@@ -33,8 +33,7 @@ or <b>any hardware</b> that downloads its configuration from a provisioning URL.
     ├── config.php              (Database connection)
     ├── templates/
     │       ├── yealink.php
-    │       ├── grandstream.php
-    │       └── fanvil.php
+    │       └── grandstream.php
     └── api/
            ├── add_device.php
            └── get_device.php
@@ -91,9 +90,6 @@ http://localhost/provision/index.php?mac=001565abcd01&file=001565abcd01.cfg
 
 Grandstream:
 http://localhost/provision/index.php?mac=000b828aa872&file=cfg000b828aa872
-
-Fanvil:
-http://localhost/provision/index.php?mac=0c3800abcd12&file=config.xml
 </pre>
 
 <hr>
@@ -193,3 +189,4 @@ http://localhost/provision/api/get_device.php?mac=001565abcd01
 
 <h2>🧑‍💻 License</h2>
 <p>MIT License – free to use and modify.</p>
+
