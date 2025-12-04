@@ -161,6 +161,39 @@ http://localhost/provision/api/get_device.php?mac=001565abcd01
 
 <hr>
 
+<h2>🛢️ SQL Query to Create Devices Table</h2>
+
+<pre>
+CREATE TABLE `devices` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `mac` VARCHAR(50) NOT NULL,
+  `vendor` VARCHAR(50) NOT NULL,
+  `model` VARCHAR(50) DEFAULT NULL,
+  `sip_user` VARCHAR(50) NOT NULL,
+  `sip_pass` VARCHAR(100) NOT NULL,
+  `sip_server` VARCHAR(100) NOT NULL,
+  `display_name` VARCHAR(100) DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `mac_unique` (`mac`)
+);
+</pre>
+
+<p>
+This table stores device provisioning information such as:
+</p>
+
+<ul>
+  <li><b>MAC Address</b> – unique device identifier</li>
+  <li><b>Vendor</b> – device manufacturer</li>
+  <li><b>Model</b> – device model</li>
+  <li><b>SIP Username</b></li>
+  <li><b>SIP Password</b></li>
+  <li><b>SIP Server Address</b></li>
+  <li><b>Display Name</b> – text shown on phone</li>
+</ul>
+
+<hr>
+
 <h2>📚 Full Provisioning Workflow</h2>
 
 <ol>
@@ -189,4 +222,5 @@ http://localhost/provision/api/get_device.php?mac=001565abcd01
 
 <h2>🧑‍💻 License</h2>
 <p>MIT License – free to use and modify.</p>
+
 
